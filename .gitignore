@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.VC.db
+
+# Build
+x64/
+Debug/
+Release/
+
+# Temporary files
+*.log
+*.tmp
+
+# Generated CSV
+countries.csv
